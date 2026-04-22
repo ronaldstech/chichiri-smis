@@ -1,1 +1,1 @@
-export const API_URL = "https://unimarket-mw.com/lozi-api/api/index.php";
+export const API_URL = "https://unimarket-mw.com/chichiri-api/api/index.php";
